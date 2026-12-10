@@ -39,6 +39,7 @@
 
 | 日期 | 公開狀態 | 查看連結 |
 | --- | --- | --- |
+| [2026-12-11](https://github.com/valueshellseeker-Frank/tw-stock-prediction/releases/tag/commit-tw-stock-v2-2026-12-11-a7dd5d26d79ca1a6) | 加密封存（2027-01-10 18:00 起可解密） | [存證附件](https://github.com/valueshellseeker-Frank/tw-stock-prediction/releases/tag/commit-tw-stock-v2-2026-12-11-a7dd5d26d79ca1a6) · [查核](https://valueshellseeker-frank.github.io/tw-stock-prediction/?date=2026-12-11) |
 | [2026-12-10](https://github.com/valueshellseeker-Frank/tw-stock-prediction/releases/tag/commit-tw-stock-v2-2026-12-10-76558e5ae071c11f) | 加密封存（2027-01-09 18:00 起可解密） | [存證附件](https://github.com/valueshellseeker-Frank/tw-stock-prediction/releases/tag/commit-tw-stock-v2-2026-12-10-76558e5ae071c11f) · [查核](https://valueshellseeker-frank.github.io/tw-stock-prediction/?date=2026-12-10) |
 | [2026-12-09](https://github.com/valueshellseeker-Frank/tw-stock-prediction/releases/tag/commit-tw-stock-v2-2026-12-09-df52bb8ee45f33c5) | 加密封存（2027-01-08 18:00 起可解密） | [存證附件](https://github.com/valueshellseeker-Frank/tw-stock-prediction/releases/tag/commit-tw-stock-v2-2026-12-09-df52bb8ee45f33c5) · [查核](https://valueshellseeker-frank.github.io/tw-stock-prediction/?date=2026-12-09) |
 | [2026-12-08](https://github.com/valueshellseeker-Frank/tw-stock-prediction/releases/tag/commit-tw-stock-v2-2026-12-08-d47b6046ac4a992c) | 加密封存（2027-01-07 18:00 起可解密） | [存證附件](https://github.com/valueshellseeker-Frank/tw-stock-prediction/releases/tag/commit-tw-stock-v2-2026-12-08-d47b6046ac4a992c) · [查核](https://valueshellseeker-frank.github.io/tw-stock-prediction/?date=2026-12-08) |
@@ -65,7 +66,7 @@
 
 | 日期 | 公開狀態 | 查看連結 |
 | --- | --- | --- |
-| [2026-11-10](https://github.com/valueshellseeker-Frank/tw-stock-prediction/releases/tag/deployment-check-2026-11-10) | 加密封存（2026-12-10 18:00 起可解密） | [存證附件](https://github.com/valueshellseeker-Frank/tw-stock-prediction/releases/tag/deployment-check-2026-11-10) |
+| [2026-11-10](https://github.com/valueshellseeker-Frank/tw-stock-prediction/releases/tag/deployment-check-2026-11-10) | 已到期，可自行解密 | [存證附件](https://github.com/valueshellseeker-Frank/tw-stock-prediction/releases/tag/deployment-check-2026-11-10) |
 
 [系列規則與驗證方式](https://github.com/valueshellseeker-Frank/tw-stock-prediction/releases/tag/series-policy-v2) · [查看全部 Releases](https://github.com/valueshellseeker-Frank/tw-stock-prediction/releases) · [策略績效](https://valueshellseeker-frank.github.io/tw-stock-prediction/performance.html) · [完整期間盤點 JSON](https://valueshellseeker-frank.github.io/tw-stock-prediction/verification-summary.json)
 
