@@ -39,6 +39,7 @@
 
 | 日期 | 公開狀態 | 查看連結 |
 | --- | --- | --- |
+| [2026-12-29](https://github.com/valueshellseeker-Frank/tw-stock-prediction/releases/tag/commit-tw-stock-v2-2026-12-29-27f234c1b3136d88) | 加密封存（2027-01-28 18:00 起可解密） | [存證附件](https://github.com/valueshellseeker-Frank/tw-stock-prediction/releases/tag/commit-tw-stock-v2-2026-12-29-27f234c1b3136d88) · [查核](https://valueshellseeker-frank.github.io/tw-stock-prediction/?date=2026-12-29) |
 | [2026-12-28](https://github.com/valueshellseeker-Frank/tw-stock-prediction/releases/tag/commit-tw-stock-v2-2026-12-28-6fe7048f271650f0) | 名單已公開 | [存證附件](https://github.com/valueshellseeker-Frank/tw-stock-prediction/releases/tag/commit-tw-stock-v2-2026-12-28-6fe7048f271650f0) · [查核](https://valueshellseeker-frank.github.io/tw-stock-prediction/?date=2026-12-28) |
 | [2026-12-24](https://github.com/valueshellseeker-Frank/tw-stock-prediction/releases/tag/commit-tw-stock-v2-2026-12-24-0fd1208d235bde12) | 加密封存（2027-01-23 18:00 起可解密） | [存證附件](https://github.com/valueshellseeker-Frank/tw-stock-prediction/releases/tag/commit-tw-stock-v2-2026-12-24-0fd1208d235bde12) · [查核](https://valueshellseeker-frank.github.io/tw-stock-prediction/?date=2026-12-24) |
 | [2026-12-23](https://github.com/valueshellseeker-Frank/tw-stock-prediction/releases/tag/commit-tw-stock-v2-2026-12-23-506afbbe8d0da8fb) | 加密封存（2027-01-22 18:00 起可解密） | [存證附件](https://github.com/valueshellseeker-Frank/tw-stock-prediction/releases/tag/commit-tw-stock-v2-2026-12-23-506afbbe8d0da8fb) · [查核](https://valueshellseeker-frank.github.io/tw-stock-prediction/?date=2026-12-23) |
